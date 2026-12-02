@@ -1,0 +1,24 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { withBase } from "../lib/content";
+
+const homeHref = withBase("/");
+---
+
+<BaseLayout
+  title="404 — Página no encontrada | R0D404"
+  description="El recurso solicitado no existe o fue archivado en R0D404."
+  currentPath="404"
+>
+  <section class="not-found-card">
+    <span class="not-found-code">404</span>
+    <h1 class="not-found-title">Página no encontrada</h1>
+    <p class="not-found-text">
+      El artículo que buscas no existe, cambió de dirección o fue archivado.
+    </p>
+    <a class="btn-primary" href={homeHref}>
+      <span aria-hidden="true">&larr;</span>
+      <span>Volver al inicio</span>
+    </a>
+  </section>
+</BaseLayout>

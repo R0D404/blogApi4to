@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+dist
+.astro
+node_modules
